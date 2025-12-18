@@ -1,0 +1,7 @@
+{
+  "name": "Orçamento de serviço",
+  "description": "A streamlined application for service providers to generate professional quotes instantly with AI-enhanced descriptions and photo uploads.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
